@@ -3,7 +3,7 @@
 
 package:
   name: r-censusgeography
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2d5044073f36bbf32f1cb934b31644a02ef17a2f97bce0f778e1145a0b688fd9
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
